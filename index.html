@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=900, initial-scale=0.85, maximum-scale=2.0, user-scalable=yes">
+    <title>陈子博</title>
+    <meta name="author" content="陈子博">
+    <meta name="description" content="陈子博的个人学术主页">
+    <link rel="stylesheet" href="./styles.css">
+  </head>
+  <body>
+    <main class="page">
+      <section class="intro">
+        <div class="intro-text">
+          <h1>陈子博</h1>
+          <p>
+            我目前是哈尔滨工业大学电子信息专业硕士研究生，本科毕业于哈尔滨工业大学（深圳）自动化专业。
+            我的研究兴趣主要集中在端侧智能、存算一体硬件部署、深度学习模型鲁棒训练与稳定推理方法。
+          </p>
+          <p>
+            我关注硬件扰动、低比特量化、权重失配和时间漂移等问题对端侧模型性能的影响，并尝试通过鲁棒训练、
+            进化优化和在线校准等方法提升模型在真实部署场景中的可靠性。
+          </p>
+          <p>Email: <a href="mailto:210320116@stu.hit.edu.cn">210320116@stu.hit.edu.cn</a></p>
+          <p class="links">
+            <a href="mailto:210320116@stu.hit.edu.cn">Email</a>
+            <span>/</span>
+            <a href="https://github.com/Burgerhai">GitHub</a>
+            <span>/</span>
+            <span>WeChat: cl10130924</span>
+          </p>
+        </div>
+        <div class="portrait">
+          <img src="./avatar.jpg" alt="陈子博头像">
+        </div>
+      </section>
+
+      <section>
+        <h2>News</h2>
+        <ul class="news-list">
+          <li><span>[2026]</span> One poster was accepted by ICML 2026.</li>
+          <li><span>[2025.09]</span> Began M.Eng. study in Electronic Information at Harbin Institute of Technology.</li>
+          <li><span>[2025.06]</span> Received B.Eng. degree in Automation from Harbin Institute of Technology, Shenzhen.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>Publications & Research</h2>
+
+        <article class="publication">
+          <div class="pub-thumb">
+            <img src="./research-dwp.png" alt="DWP 鲁棒训练算法流程图">
+          </div>
+          <div class="pub-content">
+            <h3>针对模型参数不匹配的模型鲁棒性训练算法设计</h3>
+            <p class="authors"><strong>陈子博</strong> · 第一作者</p>
+            <p><em>ICML 2026 Poster</em></p>
+            <p class="pub-links">等待网站发布具体内容</p>
+            <p>
+              面向存算一体和端侧智能部署中的权重失配、时间漂移等硬件扰动问题，提出免疫启发的 DWP 鲁棒训练算法。
+              通过多个权重扰动分支和预测一致性自适应加权，提升模型对主导噪声的鲁棒性。
+            </p>
+          </div>
+        </article>
+
+        <article class="publication">
+          <div class="pub-thumb">
+            <img src="./research-eeg.png" alt="EEG 情绪识别端侧部署流程图">
+          </div>
+          <div class="pub-content">
+            <h3>基于存算一体智能端侧设备实现 EEG 情绪识别</h3>
+            <p class="authors"><strong>陈子博</strong> · 第一作者</p>
+            <p><em>IEEE CCSSTA</em></p>
+            <p class="pub-links">
+              <a href="https://ieeexplore.ieee.org/abstract/document/11137242">Paper</a>
+            </p>
+            <p>
+              针对 4-bit 量化、写入噪声和器件非理想特性导致的精度下降问题，提出融合遗传算法与忆阻器在线校准的双层学习框架，
+              提升低功耗端侧部署中的模型稳定性。
+            </p>
+          </div>
+        </article>
+
+        <article class="publication">
+          <div class="pub-thumb">
+            <img src="./research-sentry.png" alt="SENTRY 多模态忆阻器计算框架图">
+          </div>
+          <div class="pub-content">
+            <h3>面向边缘驾驶安全的多模态忆阻器计算框架设计</h3>
+            <p class="authors"><strong>陈子博</strong> · 第二作者</p>
+            <p><em>Neural Networks</em></p>
+            <p class="pub-links">
+              <a href="https://www.sciencedirect.com/science/article/abs/pii/S0893608026005034">Paper</a>
+            </p>
+            <p>
+              提出 SENTRY 稀疏进化神经形态框架，融合视觉、听觉和生理信号实现驾驶环境与驾驶员状态协同感知；
+              结合存算一体硬件、低比特量化和进化优化训练，降低推理功耗与延迟。
+            </p>
+          </div>
+        </article>
+      </section>
+
+      <section>
+        <h2>Education</h2>
+        <table class="plain-table">
+          <tbody>
+            <tr>
+              <td class="date">2025.09 - 至今</td>
+              <td>
+                <strong>哈尔滨工业大学</strong><br>
+                硕士研究生，电子信息专业<br>
+                研究方向：端侧智能场景下深度学习模型鲁棒训练与稳定推理方法
+              </td>
+            </tr>
+            <tr>
+              <td class="date">2021.09 - 2025.06</td>
+              <td>
+                <strong>哈尔滨工业大学（深圳）</strong><br>
+                本科，自动化专业<br>
+                综合成绩：90.587，排名：38/256
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+
+      <section>
+        <h2>Awards</h2>
+        <ul class="award-list">
+          <li><strong>全国二等奖</strong>，全国大学生机械工程创新创业大赛物流技术（起重机）创意赛</li>
+          <li><strong>全国二等奖</strong>，全国大学生嵌入式芯片与系统设计大赛</li>
+          <li><strong>全国二等奖</strong>，第七届中国高校创意机器人比赛（创意设计赛道）</li>
+          <li><strong>全国三等奖</strong>，第七届中国高校创意机器人比赛（格斗机器人赛道）</li>
+          <li><strong>全国三等奖</strong>，全国大学生节能减排社会实践与科技竞赛</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>Misc</h2>
+        <p>
+          具备深度学习知识基础和较强的文献阅读、算法复现与代码实现能力；同时在嵌入式、视觉图像处理、小程序设计、
+          机械设计和电路设计等实践方向有项目经验。
+        </p>
+      </section>
+
+      <footer>
+        <p>Last updated: 2026.06</p>
+      </footer>
+    </main>
+  </body>
+</html>
